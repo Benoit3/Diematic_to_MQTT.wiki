@@ -1,5 +1,3 @@
-# HASSOS Installation
-
 Diematic32MQTT is still not packaged as an HASSOS addon. If you want to use it under HASSOS a workaround has been defined [Home Assistant forum](https://community.home-assistant.io/t/de-dietrich-diematic-modbus-to-mqtt-interface/363086/32) :
 
 You have to install the following addon in order to have terminal:
