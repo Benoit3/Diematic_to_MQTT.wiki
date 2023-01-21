@@ -21,7 +21,7 @@ Install paho MQTT client:
 
 sudo pip3 install paho-mqtt
 
-Then run Benoit’s script
+Then run the script
 
 python3 Diematic32MQTT.py
 
