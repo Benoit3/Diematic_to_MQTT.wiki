@@ -11,7 +11,7 @@ mkdir ~/docker/diematic/conf
 mkdir ~/docker/diematic/log
 ```
 Copy configuration files Diematic32MQTT.conf and logging.conf into ~/docker/diematic/conf
-Adjust parameters into Diematic32MQTT.conf (with docker it's safer to avoid using server name, localhost or 127.0.0.1 IP address)
+Adjust parameters into Diematic32MQTT.conf (with docker it's safer to avoid using server `name`, `localhost` or `127.0.0.1` IP address)
 
 ## Start
 ```
