@@ -1,6 +1,3 @@
-# Docker Installation
-
-***
 ## Requirements
 * A MQTT Broker is available
 * Docker has been installed
