@@ -1,7 +1,7 @@
 ## Requirements
 * A MQTT Broker is available
 * Docker and Docker Composer have been installed
-* you need to choose the application you want: `main-latest`, `dev-latest`, or `vX.Y.Z`
+* you need to choose the application you want: `latest`, `dev-latest`, or `vX.Y.Z`
 ## Installation
 Create 3 directories :
 
@@ -20,7 +20,7 @@ services:
   diematic:
     container_name: diematic
     restart: unless-stopped
-    image: ghcr.io/benoit3/diematic_to_mqtt:main-latest
+    image: ghcr.io/benoit3/diematic_to_mqtt:latest
     volumes:
       - ~docker/diematic/store/conf:/app/conf
       - ~docker/diematic/store/log:/app/log
