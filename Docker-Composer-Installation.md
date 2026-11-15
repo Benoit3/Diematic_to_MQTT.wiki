@@ -15,7 +15,6 @@ Adjust parameters into Diematic32MQTT.conf (with docker it's safer to avoid usin
 
 Create file `~docker/diematic/docker-compose.yml`
 ```
-version: '3'
 services:
   diematic:
     container_name: diematic
