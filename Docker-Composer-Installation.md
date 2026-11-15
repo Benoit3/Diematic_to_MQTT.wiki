@@ -28,12 +28,12 @@ services:
 ## Start
 ```
 cd ~docker/diematic
-docker-compose up -d diematic
+docker compose up -d diematic
 ```
 ## Stop
 ```
 cd ~docker/diematic
-docker-compose stop diematic
+docker compose stop diematic
 ```
 
 
